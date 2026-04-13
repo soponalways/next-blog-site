@@ -26,6 +26,10 @@ const menu: MenuItem[] = [
         label: "Freelancing",
         href: "/freelancing",
     },
+    {
+        label: "Test Route",
+        href: '/test'
+    }
 ]
 
 
@@ -84,13 +88,26 @@ export function PracticeNavbar() {
 }
 
 
-export default function PracticeLayout({ children }: { children: React.ReactNode }) {
+export default function PracticeLayout({ children, freelancing, marketing }:
+    {
+        children: React.ReactNode,
+        freelancing: React.ReactNode,
+        marketing: React.ReactNode
+    }) {
     return (
         <div>
             <PracticeNavbar />
-            {
-                children
-            }
+            <div className='grid grid-cols-2 gap-4'>
+                {
+                    freelancing
+                }
+                {
+                    marketing
+                }
+                {
+                    children
+                }
+            </div>
         </div>
     )
 }
