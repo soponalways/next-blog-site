@@ -1,5 +1,5 @@
 
-import { LoginForm } from "@/components/login-form"
+import { LoginForm } from "@/components/modules/auth/login-form"
 import { GalleryVerticalEndIcon } from "lucide-react"
 
 export default function LoginPage() {
